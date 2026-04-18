@@ -1,0 +1,20 @@
+{
+  "name": "wealth-form-crawler",
+  "version": "0.1.0",
+  "description": "Find RIAs and boutique wealth management firms with PDF intake forms (no web form alternative) and qualify them with Claude.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/index.js --limit=20"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "dotenv": "^16.4.5",
+    "googleapis": "^144.0.0",
+    "p-limit": "^6.1.0"
+  }
+}
